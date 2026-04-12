@@ -56,7 +56,7 @@ It combines **data visualization, cloud APIs, and intelligent UI design** to cre
 
 ### 📊 Dashboard
 
-![Dashboard](<img width="1920" height="1080" alt="Screenshot (316)" src="https://github.com/user-attachments/assets/9522503c-b234-4904-aafb-f5c70a340390" />
+(<img width="1920" height="1080" alt="Screenshot (316)" src="https://github.com/user-attachments/assets/9522503c-b234-4904-aafb-f5c70a340390" />
 )
 
 ### 🌍 Environment + Globe
