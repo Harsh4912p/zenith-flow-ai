@@ -2,7 +2,8 @@
 
 ### ⚡ Intelligent SaaS Platform for Real-Time Insights & Smart Analytics
 
-![Banner](./screenshots/banner.png)
+<img width="1536" height="1024" alt="ZenithFlow AI" src="https://github.com/user-attachments/assets/3ccb39e6-2675-43dc-9f74-bcae1166d108" />
+
 
 ---
 
@@ -56,28 +57,28 @@ It combines **data visualization, cloud APIs, and intelligent UI design** to cre
 
 ### 📊 Dashboard
 
-(<img width="1920" height="1080" alt="Screenshot (316)" src="https://github.com/user-attachments/assets/9522503c-b234-4904-aafb-f5c70a340390" />
-)
+<img width="1920" height="1080" alt="Screenshot (316)" src="https://github.com/user-attachments/assets/9522503c-b234-4904-aafb-f5c70a340390" />
+
 
 ### 🌍 Environment + Globe
 
-![Environment](<img width="1920" height="1080" alt="Screenshot (317)" src="https://github.com/user-attachments/assets/d102a979-734d-4e7b-8120-027e9535b37d" />
-)
+<img width="1920" height="1080" alt="Screenshot (317)" src="https://github.com/user-attachments/assets/d102a979-734d-4e7b-8120-027e9535b37d" />
+
 
 ### 👤 Profile Page
 
-![Profile](<img width="1920" height="1080" alt="Screenshot (318)" src="https://github.com/user-attachments/assets/42473129-3144-4f37-b0e4-67e94fef890d" />
-)
+<img width="1920" height="1080" alt="Screenshot (318)" src="https://github.com/user-attachments/assets/42473129-3144-4f37-b0e4-67e94fef890d" />
+
 
 ### 💳 Billing System
 
-![Billing](<img width="1920" height="1080" alt="Screenshot (319)" src="https://github.com/user-attachments/assets/7d7fb461-d809-4448-ac10-9d8365fb194b" />
-)
+<img width="1920" height="1080" alt="Screenshot (319)" src="https://github.com/user-attachments/assets/7d7fb461-d809-4448-ac10-9d8365fb194b" />
+
 
 ### 📋 Data Tables
 
-![Tables](<img width="1920" height="1080" alt="Screenshot (320)" src="https://github.com/user-attachments/assets/1b1b50e9-93f8-4e8a-bf3c-06cde5bb4584" />
-)
+<img width="1920" height="1080" alt="Screenshot (320)" src="https://github.com/user-attachments/assets/1b1b50e9-93f8-4e8a-bf3c-06cde5bb4584" />
+
 
 ---
 
