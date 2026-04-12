@@ -1,10 +1,6 @@
 # 🚀 ZenithFlow AI Dashboard
-<p align="center">
 
-<img src="https://img.shields.io/github/stars/ayushpimple30/zenithflow-ai-dashboard?style=for-the-badge" />
-<img src="https://img.shields.io/github/forks/ayushpimple30/zenithflow-ai-dashboard?style=for-the-badge" />
-<img src="https://img.shields.io/github/issues/ayushpimple30/zenithflow-ai-dashboard?style=for-the-badge" />
-<img src="https://img.shields.io/github/license/ayushpimple30/zenithflow-ai-dashboard?style=for-the-badge" />
+<p align="center">
 
 <br/>
 
