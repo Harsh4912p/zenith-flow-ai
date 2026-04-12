@@ -2,7 +2,14 @@
 
 ### ⚡ Intelligent SaaS Platform for Real-Time Insights & Smart Analytics
 
-<img width="1536" height="1024" alt="ZenithFlow AI" src="https://github.com/user-attachments/assets/3ccb39e6-2675-43dc-9f74-bcae1166d108" />
+<img width="1066" height="318" alt="ZenithFlow AI" src="https://github.com/user-attachments/assets/b9d119e7-8d71-44d6-91f6-bb21b0ae548c" />
+
+
+## 🌐 Live Demo
+
+[![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-ZenithFlow%20AI-success?style=for-the-badge)](https://zenith-flow-ai.vercel.app/)
+
+🔗 https://zenith-flow-ai.vercel.app/
 
 
 ---
