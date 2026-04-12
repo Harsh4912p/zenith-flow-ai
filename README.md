@@ -1,4 +1,25 @@
 # 🚀 ZenithFlow AI Dashboard
+<p align="center">
+
+<img src="https://img.shields.io/github/stars/ayushpimple30/zenithflow-ai-dashboard?style=for-the-badge" />
+<img src="https://img.shields.io/github/forks/ayushpimple30/zenithflow-ai-dashboard?style=for-the-badge" />
+<img src="https://img.shields.io/github/issues/ayushpimple30/zenithflow-ai-dashboard?style=for-the-badge" />
+<img src="https://img.shields.io/github/license/ayushpimple30/zenithflow-ai-dashboard?style=for-the-badge" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/React-Frontend-blue?style=for-the-badge&logo=react" />
+<img src="https://img.shields.io/badge/Firebase-Backend-orange?style=for-the-badge&logo=firebase" />
+<img src="https://img.shields.io/badge/OpenWeather-API-yellow?style=for-the-badge&logo=OpenWeather" />
+<img src="https://img.shields.io/badge/Three.js-Visualization-black?style=for-the-badge&logo=three.js" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Made%20With-Love-red?style=for-the-badge" />
+<img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=for-the-badge" />
+
+</p>
 
 ### ⚡ Intelligent SaaS Platform for Real-Time Insights & Smart Analytics
 
@@ -15,7 +36,7 @@
 ---
 
 ## 🌟 Overview
-
+<img src="https://readme-typing-svg.herokuapp.com?size=28&duration=3000&color=00F7FF&center=true&vCenter=true&width=800&lines=ZenithFlow+AI+Dashboard;Real-Time+SaaS+Analytics;AI-Powered+Insights" />
 **ZenithFlow AI** is a modern **AI-powered SaaS dashboard** designed to deliver real-time insights, environmental analytics, and smart decision support.
 
 It combines **data visualization, cloud APIs, and intelligent UI design** to create a powerful and scalable platform.
