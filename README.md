@@ -174,7 +174,7 @@ REACT_APP_FIREBASE_API_KEY=your_key
 
 ## 🧑‍💻 Author
 
-**Ayush Pimple**
+**HARSH PAWAR**
 
 * 💼 Full Stack Developer / AI Engineer
 * 🌐 Passionate about building SaaS & AI systems

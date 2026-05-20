@@ -66,26 +66,26 @@ function Overview() {
               <Divider orientation="vertical" sx={{ ml: -2, mr: 1 }} />
               <ProfileInfoCard
                 title="Profile Information"
-                description="Hi, I’m Ayush Pimple — a Full Stack Developer building AI-powered dashboards, real-time systems, and smart applications."
+                description="Hi, I’m Harsh Pawar — a Full Stack Developer building AI-powered dashboards, real-time systems, and smart applications."
                 info={{
-                  fullName: "Ayush Vipin Pimple",
+                  fullName: "Harsh Sanjay Pawar",
                   mobile: "(91) 123 1234 123",
-                  email: "ayushpimple36@gmail.com",
+                  email: "harsh20054912@gmail.com",
                   location: "INDIA",
                 }}
                 social={[
                   {
-                   link: "https://github.com/ayushpimple30",
+                   link: "https://github.com/Harsh4912p",
                    icon: <GitHubIcon />,
                    color: "secondary",
                   },
                   {
-                   link: "https://www.linkedin.com/in/ayush-pimple-241547358",
+                   link: "www.linkedin.com/in/harsh-pawar-a96464294",
                    icon: <LinkedInIcon />,
                    color: "info",
                   },
                   {
-                   link: "https://www.instagram.com/ayush_pimple_",
+                   link: "https://www.instagram.com/_harshpawarr/_",
                    icon: <InstagramIcon />,
                    color: "primary", // ✅ VERY IMPORTANT
                   },

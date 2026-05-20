@@ -35,7 +35,7 @@ import MDAvatar from "components/MDAvatar";
 import breakpoints from "assets/theme/base/breakpoints";
 
 // Images
-import ayushImg from "assets/images/ayush.png";
+import harshImg from "assets/images/harsh.png";
 import backgroundImage from "assets/images/bg-profile.jpeg";
 
 function Header({ children }) {
@@ -94,12 +94,12 @@ function Header({ children }) {
       >
         <Grid container spacing={3} alignItems="center">
           <Grid item>
-            <MDAvatar src={ayushImg} alt="Ayush Pimple" size="xl" shadow="sm" />
+            <MDAvatar src={harshImg} alt="Harsh pawar" size="xl" shadow="sm" />
           </Grid>
           <Grid item>
             <MDBox height="100%" mt={0.5} lineHeight={1}>
               <MDTypography variant="h5" fontWeight="medium">
-                Ayush Pimple
+                HARSH PAWAR
               </MDTypography>
               <MDTypography variant="button" color="text" fontWeight="regular">
                 Full Stack Developer / AI Engineer
